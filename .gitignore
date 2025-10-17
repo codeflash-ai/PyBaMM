@@ -117,3 +117,4 @@ results/
 
 # tests
 test_callback.log
+uv.lock
