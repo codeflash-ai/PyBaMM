@@ -276,3 +276,11 @@ module = [
         "pybamm.models.full_battery_models.base_battery_model.*"
         ]
 disable_error_code = "attr-defined"
+
+[tool.uv.sources]
+codeflash = { path = "../codeflash", editable = true }
+
+[dependency-groups]
+dev = [
+    "codeflash",
+]
